@@ -1,0 +1,387 @@
+* {
+  box-sizing: border-box; 
+  margin: 0;
+  padding: 0;
+}
+
+.body {
+    font-family: "Oswald", sans-serif;
+}
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+.nav {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px ;
+
+}
+.nav-logo img {
+    width: 80px;
+    height: 60px;
+}
+.nav-logo {
+    height: 0px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.nav-logo h3 {
+    text-transform: uppercase;
+    font-family:"Oswald",sans-serif;
+}
+.nav-logo h3 span{
+    color: #444444;
+}
+.nav-link{
+    display: flex;
+    gap: 35px;
+    align-items: center; 
+    position: sticky;
+    z-index: 1;
+   
+}
+.nav-link li {
+    list-style: none;
+    font-weight: 400px;
+    font-size: 20px; 
+    font-family:"Oswald",sans-serif;
+    color: #FFFFFF;
+    /* transition: 0.3s ease; */
+    
+}
+
+.nav-link li:hover{
+    text-decoration: overline;
+}
+
+.cat-fon{
+    position: absolute;
+    right: 0;
+}
+.hero-text h1{
+font-weight: 400;
+font-size: 60px;
+font-family: "Oswald",sans-serif;
+line-height: 60px;
+}
+.hero-text h4 {
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 80px;
+    text-transform: uppercase;
+}
+.hero-text button {
+    font-weight: 300;
+    font-size: 19px;
+    color: white;
+    width: 244px;
+    height: 60px;
+    background-color: #68B738;
+}
+.hero {
+    display: flex;
+    z-index: 1;
+    position: sticky;
+    align-items: center;
+    
+
+}
+.hero-img img{
+    width: 660px;
+    height: 550px;
+   
+}
+.section-1 {
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+  
+}
+.card {
+    width: 550px;
+    height: 374px;
+    background-color: #F2F2F2;
+
+    
+}
+
+.card-img {
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    gap: 29px;
+
+}
+
+
+.card p {
+    margin: 5px;
+    padding: 20px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+
+}
+.card-text {
+    padding: 10px;
+    margin: 10px;
+    gap: 24px;
+    display: flex;
+}
+
+.card-img h3{
+    font-family: "Oswald",sans-serif;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 36px;
+}
+.card-text h4{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    font-family: "Oswald",sans-serif;
+
+}
+.milestones-2 {
+    margin-top: 50px;
+}
+.milestones-2 h4 {
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 60px;
+    font-family: "Oswald",sans-serif;
+}
+.milostones-cards {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 0;
+    
+}
+.milostone-card {
+    width: 1000px;
+    border-radius: 15px;
+    background-color: white;
+    padding: 30px 20px;
+    position: relative;
+    
+}
+.milostone-card p {
+    font-weight: 400;
+    font-size: 16px;
+    /* background-color: #68B738; */
+}
+.milostone-card h3{
+    font-weight: 400;
+    font-size: 250px;
+    line-height: 280px;
+    background-color: white;
+    width:112px ;
+    height: 280px;
+    color: #F2F2F2;
+    font-size: 200px;
+    font-family: "Oswald",sans-serif; 
+    z-index: 1;
+    position: absolute;
+    top: 0;
+    right: 30px;
+    
+ }
+
+ .testimonials{
+    margin-top: 120px ;
+ }
+
+ .testimonial-cards{
+    margin-top: 50px;
+    background-color: #F2F2F2;
+    height: 462px;
+
+ }
+ .testimonials h4 {
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 60px;
+    color: #000000;
+ }
+
+ .testimonial-text{
+    padding-top: 70px;
+ }
+ .testimonial-text p{
+  font-weight: 400;
+  font-size: 16px;
+  color: #444444;
+  font-family: Arial;
+  
+ }
+ .block-card h3 {
+font-weight: 400;
+font-size: 30px;
+line-height: 37px;
+display: flex;
+justify-content: center;
+margin-top: 10px;
+ }
+
+ .block-card {
+    width: 162px;
+    height: 77px;
+    border: 1px solid #CDCDCD;
+    
+ }
+ .block-card p{
+    font-weight: 400;
+    font-size: 14px;
+    /* line-height: 65px; */
+    text-align: center;
+    font-family: Arial,sans-serif;
+ }
+ .testimonial-block {
+    display: flex;
+    gap: 35px;
+    margin-top: 50px;
+
+ }
+ .testimonial-text h5{
+    display: flex;
+    margin-top: 50px;
+    gap: 60px;
+    color: #000000;
+    font-family: "Oswald",sans-serif;
+ }
+ .testimonials-card img {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+
+ }
+
+ .testimonials-cards{
+    position: relative;
+ }
+ .blocks{
+    display: flex;
+    justify-content: space-between;
+
+ }
+ .cart-img {
+    position: relative;
+    top: -200px;
+ }
+ .line span {
+font-weight: 400;
+font-size: 20px;
+font-family: "Oswald",sans-serif;
+
+ 
+ }
+ .line-1{
+    width: 428px;
+    height: 6px;
+    border-radius: 6px;
+    background-color: #DCDCDC;
+    position: relative;
+    display: inline-block;
+    
+    
+ }
+ .line-2 {
+    width: 34px;
+    height: 34px;
+    border-radius: 50px;
+    background-color: #00000029;
+    position: absolute;
+    top: -20px;
+    left: 190px; 
+
+ }
+
+ .line{
+   position: absolute;
+   top: 382px;
+ }
+ .contacts-section {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 21px;
+    font-family: "Oswald",sans-serif;
+    /* background-color: #111111; */
+    position: relative;
+    /* width: 162px; */
+ }
+ .contacts-container p {
+    font-weight: 500;
+    /* font-size: ; */
+    line-height: 20px;
+    font-family: "Oswald",sans-serif;
+
+ }
+
+.contacts-map iframe{
+    width: 100%;
+}
+.contacts-info {
+    width: 570px;
+    height: 201px;
+    /* border: 3px solid blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 50px ;
+    position: absolute;
+    background-color: white;
+    margin: 70px;
+    /* transform: translate(-50%, -50%); */
+
+}
+.footer {
+width: 1,244px;
+height: 142px;
+ display: flex;
+ justify-content: space-between;
+ background-color: #F2F2F2;
+ padding-top: 20px;
+ padding: 43px;
+}
+.logo-box h3{
+    width: 128px;
+    height: 24px;
+    color: #444444;
+    font-family: "Oswald",sans-serif;
+    padding-left: 30px;
+    padding-top: 30px;
+}
+.photo-grid img {
+    width: 30px;
+    height: 30px;
+    margin-top: 30px;
+}
+.photo-img  {
+display: flex;
+margin-top: 30px;
+}
+.photo-img h4{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    font-family: Arial,sans-serif;
+    color: #444444;
+}
+.photo-img img{
+    width: 27px;
+    height: 34px;
+    margin-left: 15px;
+}
+
+
+
+
+
+   
+
+
+
